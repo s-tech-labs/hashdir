@@ -1,0 +1,10 @@
+node_modules
+out
+dist
+*.tgz
+coverage
+*.lcov
+.env
+.env.local
+.cache
+.DS_Store

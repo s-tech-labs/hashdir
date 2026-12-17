@@ -1,0 +1,16 @@
+{
+  "name": "hashdir",
+  "version": "0.1.1",
+  "module": "hashdir.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "build": "bun build ./hashdir.ts --target=bun --outfile=dist/hashdir"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.5",
+    "typescript": "7.0.2"
+  }
+}
